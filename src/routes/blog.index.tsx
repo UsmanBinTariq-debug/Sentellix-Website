@@ -5,9 +5,9 @@ export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
       { title: "Blog - Sentellix" },
-      { name: "description", content: "Practical writing on AI integration, automation, and workflow design for SMBs." },
+      { name: "description", content: "Practical writing on AI integration, automation, and workflow design for businesses." },
       { property: "og:title", content: "Blog - Sentellix" },
-      { property: "og:description", content: "Practical writing on AI integration for SMBs." },
+      { property: "og:description", content: "Practical writing on AI integration for businesses." },
     ],
   }),
   component: BlogIndex,

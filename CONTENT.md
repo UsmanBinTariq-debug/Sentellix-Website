@@ -9,8 +9,7 @@ Edit these files to update copy, lists, services, etc:
 - `src/data/site.json` - site name, contact email, EmailJS keys
 - `src/data/landing.json` - homepage hero, services, process, values
 - `src/data/faq.json` - FAQ questions and answers
-- `src/data/testimonials.json` - testimonial cards
-- `src/data/portfolio.json` - portfolio case studies
+- `src/data/portfolio.json` - real estate workflow examples
 
 Add, remove, or reorder items in the `items` arrays. The site picks up the change on the next build.
 

@@ -4,7 +4,7 @@
   "items": [
     {
       "q": "What exactly does Sentellix do?",
-      "a": "We integrate practical AI into the daily operations of small and mid-size businesses. Lead response, bookings, follow-ups, review collection, CRM workflows. We scope, build, test, document, and hand over the system."
+      "a": "Sentellix connects the tools your business already uses. Automate lead follow-ups, CRM updates, document processing and reports with n8n, Make, Zapier and APIs."
     },
     {
       "q": "How is this different from buying an AI SaaS tool?",
@@ -20,15 +20,15 @@
     },
     {
       "q": "What tools do you build on?",
-      "a": "Whatever you already use. Common stacks include GoHighLevel, Follow Up Boss, Vagaro, Calendly, Twilio, OpenAI, n8n, Make, and Zapier."
+      "a": "Whatever you already use. Common stacks include GoHighLevel, Follow Up Boss, Calendly, Twilio, OpenAI, n8n, Make, and Zapier."
     },
     {
       "q": "Do I own the system after you build it?",
       "a": "Yes. You get full documentation of every tool used. Note that any third-party tools we build on (such as Twilio, OpenAI, or your CRM) require their own ongoing subscriptions paid directly by you in the form of a retainer fees to keep the system running."
     },
     {
-      "q": "Which industries do you specialise in?",
-      "a": "Hair and beauty salons in the US and London UK, and residential real estate agents and small brokerages in the US and UK. We do take on other industries case by case."
+      "q": "Who is Sentellix for?",
+      "a": "Businesses whose teams repeatedly copy data, update CRMs, chase follow-ups or compile reports. During the free audit we walk through one task using your existing tools."
     },
     {
       "q": "What if the system breaks?",

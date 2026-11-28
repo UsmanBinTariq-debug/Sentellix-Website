@@ -11,7 +11,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { Header, Footer, FloatingCTA } from "@/components/site-chrome";
+import { Header, Footer } from "@/components/site-chrome";
 
 function NotFoundComponent() {
   return (
@@ -78,19 +78,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sentellix - AI systems that actually work for SMBs" },
-      { name: "description", content: "Sentellix is an AI integration partner for small and mid-size businesses in the US and UK. We build practical AI systems that save time and recover revenue." },
+      { title: "Sentellix | AI automation and systems integration" },
+      { name: "description", content: "Sentellix connects the tools your business already uses. Automate lead follow-ups, CRM updates, document processing and reports with n8n, Make, Zapier and APIs." },
       { name: "author", content: "Sentellix" },
-      { property: "og:title", content: "Sentellix - AI systems that actually work for SMBs" },
-      { property: "og:description", content: "Practical AI integration for SMBs. We build, document, and hand over systems that work." },
+      { property: "og:title", content: "Sentellix | AI automation and systems integration" },
+      { property: "og:description", content: "Sentellix connects the tools your business already uses. Automate lead follow-ups, CRM updates, document processing and reports with n8n, Make, Zapier and APIs." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" },
     ],
   }),
   shellComponent: RootShell,
@@ -125,7 +123,6 @@ function RootComponent() {
           <Outlet />
         </main>
         <Footer />
-        <FloatingCTA />
       </div>
     </QueryClientProvider>
   );

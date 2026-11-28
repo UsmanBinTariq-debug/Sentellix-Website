@@ -1,144 +1,55 @@
 {
-  "title": "Selected Work",
-  "subtitle": "Real systems. Real results. Here's what we've built and what it did.",
+  "title": "Workflow examples",
+  "subtitle": "Start with a real estate project built by Usman, then explore examples of tasks Sentellix can automate for your business.",
   "items": [
     {
-      "title": "Missed Call Text-Back System",
-      "industry": "Hair and Beauty",
-      "summary": "When a call goes unanswered, an SMS fires within 60 seconds; apologizing, offering a booking link, and inviting a reply. Leads that would have called the next salon book with you instead.",
-      "outcomes": ["Captures lost bookings automatically"],
-      "stack": ["Make.com", "Twilio"],
-      "priority": "high"
+      "title": "Property listings to Google Sheets",
+      "industry": "Real estate · Personal project",
+      "summary": "I built this for a friend who checked listing pages each morning. The workflow reads a listings page, extracts the property details and updates a Google Sheet.",
+      "stack": [
+        "AI extraction",
+        "Google Sheets"
+      ],
+      "outcomes": [
+        "Price, size, bedrooms and bathrooms appear in the sheet."
+      ]
     },
     {
-      "title": "No-Show Recovery Automation",
-      "industry": "Hair and Beauty",
-      "summary": "No-show? An immediate text goes out. Another follows the next day. A rebook offer fires on day 3. A discount kicks in on day 7 if they still haven't booked. Recovers 20-30% of clients you'd otherwise lose for good.",
-      "outcomes": ["Recovers 20-30% of no-shows"],
-      "stack": ["Make.com", "Twilio", "Vagaro API"]
+      "title": "Website enquiry to CRM",
+      "industry": "Sales · Example",
+      "summary": "When a form arrives, create or update the contact and assign a follow-up to the right person.",
+      "stack": [
+        "Web forms",
+        "CRM",
+        "APIs"
+      ],
+      "outcomes": [
+        "The contact record includes the original question."
+      ]
     },
     {
-      "title": "Automated Review Request System",
-      "industry": "Hair and Beauty",
-      "summary": "Two hours after every appointment, a text goes out with a direct Google review link. No response in 48 hours? A follow-up fires automatically. Salons using this see 3-5x more reviews than asking in person.",
-      "outcomes": ["3-5x more Google reviews"],
-      "stack": ["Make.com", "Twilio"],
-      "priority": "high"
+      "title": "Incoming documents to a review queue",
+      "industry": "Operations · Example",
+      "summary": "Extract key fields from a document, then send incomplete records to a person for review.",
+      "stack": [
+        "AI extraction",
+        "Workflow automation"
+      ],
+      "outcomes": [
+        "A reviewer can check missing information before the record moves on."
+      ]
     },
     {
-      "title": "Appointment Reminder Sequence",
-      "industry": "Hair and Beauty",
-      "summary": "Clients get a reminder 48 hours out and again 2 hours before. They confirm or cancel with one tap. Cancellations trigger an instant rebook offer, and notify the stylist to fill the slot before it's wasted.",
-      "outcomes": ["Reduces no-shows by up to 40%"],
-      "stack": ["Make.com", "Fresha/Vagaro"]
-    },
-    {
-      "title": "Win-Back Campaign for Inactive Clients",
-      "industry": "Hair and Beauty",
-      "summary": "Any client who hasn't booked in 60 days gets a personalized text: a we-miss-you message and a 15% off offer with a direct booking link. Runs every month on autopilot. Zero manual work.",
-      "outcomes": ["Reactivates lapsed clients on autopilot"],
-      "stack": ["Make.com", "Airtable"]
-    },
-    {
-      "title": "AI Receptionist — Inbound Call Handling",
-      "industry": "Hair and Beauty",
-      "summary": "AI answers every call 24/7: handles pricing questions, checks availability, books appointments directly into the system, and texts a confirmation. Trained on your exact services and staff. You never miss a booking again.",
-      "outcomes": ["100% of calls answered", "Bookings captured after hours"],
-      "stack": ["VAPI", "ElevenLabs", "Make.com"]
-    },
-    {
-      "title": "New Client Welcome Sequence",
-      "industry": "Hair and Beauty",
-      "summary": "First-time booking? A 3-message sequence runs automatically over 7 days: a warm welcome, pre-appointment tips, and a post-visit check-in that asks for a review. Turns one-time visitors into regulars.",
-      "outcomes": ["Higher first-visit retention"],
-      "stack": ["Make.com", "Twilio"]
-    },
-    {
-      "title": "Instagram DM Auto-Response for Bookings",
-      "industry": "Hair and Beauty",
-      "summary": "Someone DMs asking about pricing or availability? AI replies instantly with the right info and a booking link, at any hour. Converts social media interest into booked appointments instead of ignored messages.",
-      "outcomes": ["Converts social DMs to bookings"],
-      "stack": ["ManyChat", "Make.com"]
-    },
-    {
-      "title": "Speed-to-Lead AI Response System",
-      "industry": "Real Estate",
-      "summary": "New Zillow lead? An AI SMS fires in under 60 seconds, referencing the exact property, asking about pre-approval and timeline, and routing serious buyers directly to you. Leads contacted in under 5 minutes are 21x more likely to convert.",
-      "outcomes": ["60-second lead response", "21x higher conversion rate"],
-      "stack": ["Make.com", "OpenAI", "Twilio"],
-      "priority": "high"
-    },
-    {
-      "title": "Cold Lead Re-Engagement Sequence",
-      "industry": "Real Estate",
-      "summary": "Lead went quiet? A 6-touch sequence runs over 30 days: market updates, new listings matching their criteria, price drop alerts. Personalized. Automated. Agents consistently re-engage 30-50% of leads they'd written off.",
-      "outcomes": ["Reactivates 30-50% of dead pipeline"],
-      "stack": ["Make.com", "Follow Up Boss", "OpenAI"],
-      "priority": "high"
-    },
-    {
-      "title": "AI Lead Qualification Chatbot",
-      "industry": "Real Estate",
-      "summary": "Website chatbot qualifies every lead 24/7: budget, location, timeline, financing. Scores them hot, warm, or cold. Alerts the agent only for serious buyers. Syncs everything to the CRM automatically. Saves 5+ hours a week on manual qualification.",
-      "outcomes": ["5+ hours/week saved", "Only serious leads reach the agent"],
-      "stack": ["Voiceflow", "Make.com", "OpenAI"],
-      "priority": "high"
-    },
-    {
-      "title": "Post-Showing Follow-Up Automation",
-      "industry": "Real Estate",
-      "summary": "Right after every showing, a text goes out: thank you, any questions, ready to offer? Silence for 48 hours? A follow-up fires with a quick market comparison. Keeps momentum without the agent having to chase.",
-      "outcomes": ["Faster offer decisions", "No lead left without a follow-up"],
-      "stack": ["Make.com", "Twilio"]
-    },
-    {
-      "title": "CRM Auto-Population from Lead Sources",
-      "industry": "Real Estate",
-      "summary": "Every lead from Zillow, Realtor.com, Instagram, or referrals creates a CRM contact automatically. Tagged by source, assigned a follow-up sequence, and flagged to the agent. Manual data entry drops to zero.",
-      "outcomes": ["Zero manual CRM entry", "No lead falls through the cracks"],
-      "stack": ["Make.com", "Follow Up Boss API"]
-    },
-    {
-      "title": "AI Voice Agent for Inbound Inquiries",
-      "industry": "Real Estate",
-      "summary": "AI answers inbound calls 24/7 and qualifies on budget, timeline, and pre-approval, books a callback, and texts a confirmation. By the time the agent speaks to a lead, they already know they're serious.",
-      "outcomes": ["Zero missed calls", "Pre-qualified leads only reach the agent"],
-      "stack": ["VAPI", "ElevenLabs", "Make.com"]
-    },
-    {
-      "title": "Listing Alert Automation for Buyer Leads",
-      "industry": "Real Estate",
-      "summary": "New listing matches a buyer's criteria? A personalized SMS fires within minutes with the address, specs, price, and a showing request link. The agent who responds first wins, this makes sure that's always you.",
-      "outcomes": ["First response every time", "More showings booked"],
-      "stack": ["Make.com", "MLS API", "Twilio"]
-    },
-    {
-      "title": "Referral Request Automation",
-      "industry": "Real Estate",
-      "summary": "30 days after every closing, a personalized congratulations message goes out, and asks if they know anyone buying or selling. Runs for every deal automatically. Turns happy clients into a steady referral source without lifting a finger.",
-      "outcomes": ["Consistent referral pipeline", "Zero manual outreach"],
-      "stack": ["Make.com", "Twilio"]
-    },
-    {
-      "title": "AI Chatbot for Website FAQ",
-      "industry": "General",
-      "summary": "Trained on your actual services, pricing, and policies. Answers questions 24/7, captures lead contact info, and escalates to a human when needed. Visitors get answers instantly, and you wake up to qualified leads in your inbox.",
-      "outcomes": ["24/7 lead capture", "Fewer repetitive enquiries"],
-      "stack": ["Voiceflow", "OpenAI"]
-    },
-    {
-      "title": "Google Review Response Automation",
-      "industry": "General",
-      "summary": "Every new Google review: 5 stars or 1 star, gets an AI-drafted response written in your voice. You approve it, then it posts. Your profile stays active and engaged without spending 20 minutes a week on copy.",
-      "outcomes": ["Stronger local SEO", "Professional responses on every review"],
-      "stack": ["Make.com", "OpenAI", "Google Business API"]
-    },
-    {
-      "title": "WhatsApp Business Automation",
-      "industry": "General",
-      "summary": "Auto-responds to WhatsApp enquiries, sends appointment confirmations, shares menus or listings, and follows up after every interaction. Built specifically for the UK market where WhatsApp is how clients actually communicate.",
-      "outcomes": ["Instant responses on WhatsApp", "Higher UK client engagement"],
-      "stack": ["Make.com", "WhatsApp Business API"]
+      "title": "Weekly reporting from shared tools",
+      "industry": "Reporting · Example",
+      "summary": "Collect figures from connected tools and update a shared report on a schedule.",
+      "stack": [
+        "APIs",
+        "Spreadsheets"
+      ],
+      "outcomes": [
+        "The team can review the figures in one place."
+      ]
     }
   ]
 }

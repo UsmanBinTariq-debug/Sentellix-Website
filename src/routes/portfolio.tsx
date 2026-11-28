@@ -6,9 +6,9 @@ export const Route = createFileRoute("/portfolio")({
   head: () => ({
     meta: [
       { title: "Portfolio - Sentellix" },
-      { name: "description", content: "Selected AI integration projects. The problems, the systems, and the outcomes." },
+      { name: "description", content: "Explore workflows for CRM updates, document processing and reporting." },
       { property: "og:title", content: "Portfolio - Sentellix" },
-      { property: "og:description", content: "Selected work from Sentellix." },
+      { property: "og:description", content: "Explore business workflow examples from Sentellix." },
     ],
   }),
   component: PortfolioPage,
@@ -30,7 +30,6 @@ function PortfolioPage() {
               <div className="md:col-span-1">
                 <div className="text-xs font-semibold uppercase tracking-wider text-accent">{p.industry}</div>
                 <h2 className="mt-2 text-xl font-bold">{p.title}</h2>
-                <div className="mt-1 text-sm text-muted-foreground">{p.client}</div>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {p.stack.map((s) => (
                     <span key={s} className="rounded-md bg-secondary px-2 py-1 text-xs text-secondary-foreground">{s}</span>

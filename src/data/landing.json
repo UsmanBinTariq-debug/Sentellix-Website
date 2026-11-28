@@ -1,32 +1,38 @@
 {
   "hero": {
-    "eyebrow": "AI Integration Partner for SMBs",
-    "title": "We don't sell AI strategy. We build AI systems that work.",
-    "subtitle": "Sentellix helps small and mid-size businesses in the US and UK eliminate manual, time-wasting workflows by integrating practical AI solutions that deliver real, measurable results.",
-    "primaryCta": { "label": "Book a free workflow audit", "href": "/contact" },
-    "secondaryCta": { "label": "See our work", "href": "/portfolio" }
+    "eyebrow": "AI automation & systems integration",
+    "title": "Less busywork.",
+    "subtitle": "Sentellix connects the tools your team already uses, so leads get a reply, records stay in sync, and reports are ready when you need them.",
+    "primaryCta": {
+      "label": "Book a free workflow audit",
+      "href": "/contact"
+    },
+    "secondaryCta": {
+      "label": "Explore workflow examples",
+      "href": "/portfolio"
+    },
+    "emphasis": "Better flow."
   },
-  "stats": [
-    { "value": "55%", "label": "of SMBs adopted AI in 2025" },
-    { "value": "917 min", "label": "average lead response time we replace with 60 seconds" },
-    { "value": "10-15 hrs", "label": "per week recovered for typical clients" }
-  ],
   "services": [
     {
-      "title": "AI Receptionist and Lead Response",
-      "description": "Inbound calls answered, missed calls texted back, leads contacted in under 60 seconds. Built on your tools, trained on your business."
+      "title": "Workflow automation",
+      "description": "Move information between apps when a form arrives or a record changes."
     },
     {
-      "title": "Follow-up and Re-engagement Sequences",
-      "description": "Multi-week automations that recover no-shows, rebook clients, and warm up cold leads without a single manual reminder."
+      "title": "AI integration",
+      "description": "Extract fields from documents or sort incoming requests for someone to review."
     },
     {
-      "title": "Workflow Automation",
-      "description": "From bookings to reviews to CRM hygiene, we map the workflow, build the system, document it, and hand it over."
+      "title": "CRM and sales automation",
+      "description": "Create a contact, assign the next follow-up and keep the sales record up to date."
     },
     {
-      "title": "Custom AI Agents",
-      "description": "When off-the-shelf tools fall short, we build agents that read, write, and act inside your stack."
+      "title": "Data and reporting automation",
+      "description": "Sync spreadsheet rows and bring figures from different tools into one report."
+    },
+    {
+      "title": "Custom business automation",
+      "description": "Connect the steps that are specific to your business, including approvals and handoffs."
     }
   ],
   "values": [
@@ -48,15 +54,36 @@
     }
   ],
   "process": [
-    { "step": "01", "title": "Workflow audit", "description": "We sit with you, map the manual work, and identify what AI can realistically remove." },
-    { "step": "02", "title": "Scoped proposal", "description": "A flat-fee plan with exact outcomes, timelines, and tools. No vague retainers." },
-    { "step": "03", "title": "Build and test", "description": "We build inside your stack, test against real scenarios, and iterate until it just works." },
-    { "step": "04", "title": "Handover and support", "description": "You get full documentation. Optional retainer keeps the system evolving as your business grows." }
+    {
+      "step": "01",
+      "title": "Map the task",
+      "description": "Walk through a recent example together and identify the repetitive steps."
+    },
+    {
+      "step": "02",
+      "title": "Design the workflow",
+      "description": "Agree on the tools, triggers and places where a person needs to make a decision."
+    },
+    {
+      "step": "03",
+      "title": "Build and test",
+      "description": "Connect the tools and test the workflow with sample records."
+    },
+    {
+      "step": "04",
+      "title": "Document and hand over",
+      "description": "Get written instructions and a walkthrough of the finished system."
+    },
+    {
+      "step": "05",
+      "title": "Post-delivery support",
+      "description": "Choose the ongoing support your workflow needs."
+    }
   ],
-  "founding": "Sentellix was born from a simple observation: AI is transforming how businesses operate, but most small and mid-size businesses are being left behind. Not because they don't want it, but because the people selling it are making it too complicated and too expensive. Two founders, one clear mission; bridge that gap before someone else does. We are not here to consult, we are here to build.",
+  "founding": "I’m Usman Bin Tariq, founder of Sentellix. I build custom workflows around the way your business already works. Show me a task you keep doing by hand, and I’ll help you work out which steps you can automate.",
   "finalCta": {
-    "title": "Ready to stop drowning in manual work?",
-    "subtitle": "Tell us about your biggest workflow bottleneck. If we can't help, we'll tell you straight.",
+    "title": "Which task would you like to stop doing by hand?",
+    "subtitle": "Bring one example to a free workflow audit. We’ll walk through what happens today and identify one step you could automate.",
     "label": "Start the conversation"
   }
 }
